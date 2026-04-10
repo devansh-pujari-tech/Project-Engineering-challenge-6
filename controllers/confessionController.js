@@ -1,4 +1,6 @@
+// controllers/confessionController.js
 const confessionService = require('../services/confessionService')
+
 
 const create = (req, res) => {
   const validation = confessionService.validateConfessionData(req.body)
